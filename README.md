@@ -1,6 +1,6 @@
-<h1 align="center">📱 React Native X Clone </h1>
+<h1 align="center">📱  X Clone </h1>
 
-![Demo App](/mobile/assets/images/screenshot-for-readme.png)
+![Demo App](/mobile/assets/images/image-readme.png)
 
 Welcome to the **X Clone** tutorial! In this course, you'll build a fully functional clone of the X (formerly Twitter) app using React Native — and deploy both frontend and backend with full authentication and cloud database integration.
 
@@ -78,7 +78,3 @@ cd mobile
 npm install
 npx expo start
 ```
-
-👨‍💻 Author Amine Ould Medjeber Full-Stack Developer 
- [ouldmedjeberamine@gmail.com] 
- 🌐 [www.linkedin.com/in/amine-medjeber]
